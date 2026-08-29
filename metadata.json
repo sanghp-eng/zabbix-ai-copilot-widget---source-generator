@@ -1,0 +1,6 @@
+{
+  "name": "Zabbix AI Copilot Widget & Source Generator",
+  "description": "Zabbix dashboard AI Copilot widget based on initMAX/Zabbix-UI-Widgets-ChatGPT with real-time incident analysis, live dashboard simulation, and full downloadable Zabbix module source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
